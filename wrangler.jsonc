@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "l-hy-ws-shortener",
+  "name": "hyws-shortlink",
   "main": "src/index.js",
   "compatibility_date": "2025-01-01",
   "observability": { "enabled": true },
